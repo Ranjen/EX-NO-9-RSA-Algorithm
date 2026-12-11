@@ -53,11 +53,10 @@ The security of RSA relies on the difficulty of factoring large numbers; thus, c
 int main()
 {
     int p = 3, q = 11;
-    int n, phi, e = 3, d = 7;
+    int n, e = 3, d = 7;
     int msg, encrypted, decrypted;
 
     n = p * q;
-    phi = (p - 1) * (q - 1);
 
     printf("Enter a message (number): ");
     scanf("%d", &msg);
